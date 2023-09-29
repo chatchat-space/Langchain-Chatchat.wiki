@@ -4,7 +4,7 @@
 
 ## 项目介绍
 
-- ### 总体介绍
+### 总体介绍
 
 📃 **LangChain-Chatchat** (原 Langchain-ChatGLM):  基于 Langchain 与 ChatGLM 等大语言模型的本地知识库问答应用实现。
 
@@ -17,7 +17,7 @@
 ⛓️ 本项目实现原理如下图所示，过程包括加载文件 -> 读取文本 -> 文本分割 -> 文本向量化 -> 问句向量化 -> 在文本向量中匹配出与问句向量最相似的 `top k`个 -> 匹配出的文本作为上下文和问题一起添加到 `prompt`中 -> 提交给 `LLM`生成回答。
 
 
-- ### 算法流程
+### 算法流程
 
 📺 [原理介绍视频](https://www.bilibili.com/video/BV13M4y1e7cN/?share_source=copy_web&vd_source=e6c5aafe684f30fbe41925d61ca6d514)
 
@@ -28,12 +28,12 @@
 ![实现原理图2](https://github.com/chatchat-space/langchain-chatchat/blob/master/img/langchain+chatglm2.png?raw=True)
 
 
-- ### 支持功能简介
+### 支持功能简介
 
 
 ## 开发环境部署
-- ### 配置要求
-  - #### 软件要求
+### 配置要求
+#### 软件要求
 
 要顺利运行本代码，请按照以下软件要求进行配置
 **最低要求**
@@ -68,11 +68,11 @@
 请注意，如果使用最低配置，仅能保证代码能够运行，但运行速度较慢，体验不佳。
 
 
-  - #### VPN
+#### VPN
 
 如果您位于中国(含港，澳，台) 需要调用OpenAI 或者 其他境外模型的API，需要使用VPN工具或访问镜像站。
 
-- ### docker部署
+### docker部署
 开发组为开发者们提供了一键部署的docker镜像文件懒人包。
 开发者们可以在 AutoDL 平台 和 Docker平台一键部署。
 
@@ -93,9 +93,9 @@ docker run -d --gpus all -p 80:8501 registry.cn-beijing.aliyuncs.com/chatchat/ch
 - 首次拉取和启动均需要一定时间，首次启动时请参照下图使用 `docker logs -f <container id>` 查看日志
 - 如遇到启动过程卡在 `Waiting..` 步骤，建议使用 `docker exec -it <container id> bash` 进入 `/logs/` 目录查看对应阶段日志
 
-- ### 本地部署
+### 本地部署
 
-  - #### 环境安装
+#### 环境安装
 
 ##### 环境检查
 
@@ -155,7 +155,7 @@ $ pip install -r requirements.txt
 
 注：使用 `langchain.document_loaders.UnstructuredFileLoader`进行 `.docx` 等格式非结构化文件接入时，可能需要依据文档进行其他依赖包的安装，请参考 [langchain 文档](https://python.langchain.com/en/latest/modules/indexes/document_loaders/examples/unstructured_file.html)。
 
-  - #### 模型下载
+#### 模型下载
 
 如需在本地或离线环境下运行本项目，需要首先将项目所需的模型下载至本地，通常开源 LLM 与 Embedding 模型可以从 [HuggingFace](https://huggingface.co/models) 下载。
 
@@ -169,7 +169,7 @@ $ git clone https://huggingface.co/THUDM/chatglm2-6b
 $ git clone https://huggingface.co/moka-ai/m3e-base
 ```
 
-  - #### 初始化知识库
+#### 初始化知识库
 
 当前项目的知识库信息存储在数据库中，在正式运行项目之前请先初始化数据库（我们强烈建议您在执行操作前备份您的知识文件）。
 
@@ -185,7 +185,7 @@ $ git clone https://huggingface.co/moka-ai/m3e-base
   $ python init_database.py --recreate-vs
   ```
   
-  - #### 一键启动
+#### 一键启动
 
 ##### 启动命令
 
@@ -221,20 +221,20 @@ $ python startup.py --all-webui --model-name Qwen-7B-Chat
 
 您可以编辑configs下的配置文件来控制项目的运行逻辑，推荐从项目提供的`*_config.py.example`文件复制修改。
 
-- ### 基础配置项 basic_config.py
+### 基础配置项 basic_config.py
 
-- ### 模型配置项 model_config.py
+### 模型配置项 model_config.py
 
-- ### 知识库配置项 kb_config.py
+### 知识库配置项 kb_config.py
 
-- ### 提示词配置项 prompt_config.py
+### 提示词配置项 prompt_config.py
 
-- ### 服务和端口配置项 server_config.py
+### 服务和端口配置项 server_config.py
 
 
 ## 最佳实践
 
-- ### 使用自定义的分词器
+### 使用自定义的分词器
 1. 在```text_splitter```文件夹下新建一个文件，文件名为您的分词器名字，比如`my_splitter.py`，然后在`__init__.py`中导入您的分词器，如下所示：
 ```python
 from .my_splitter import MySplitter
@@ -251,9 +251,9 @@ TEXT_SPLITTER = "MySplitter"
 
 完成上述步骤后，就能使用自己的分词器了。
 
-- ### 使用自定义的 Agent 工具
+### 使用自定义的 Agent 工具
 
-1. #### 创建自己的Agent工具
+#### 1. 创建自己的Agent工具
 + 开发者在```server/agent```文件中创建一个自己的文件，并将其添加到```tools.py```中。这样就完成了Tools的设定。
 
 + 当您创建了一个```custom_agent.py```文件，其中包含一个```work```函数，那么您需要在```tools.py```中添加如下代码：
@@ -267,7 +267,7 @@ Tool.from_function(
 ```
 + 请注意，如果你确定在某一个工程中不会使用到某个工具，可以将其从Tools中移除，降低模型分类错误导致使用错误工具的风险。
 
-2. #### 修改 custom_template.py文件
+#### 2. 修改 custom_template.py文件
 开发者需要根据自己选择的大模型设定适合该模型的Agent Prompt和自自定义返回格式。
 在我们的代码中，提供了默认的两种方式，一种是适配于GPT和Qwen的提示词：
 ```python
@@ -320,30 +320,30 @@ Thought: {agent_scratchpad}
 """
 ```
 
-3. #### 局限性
+#### 3. 局限性
 1. 在我们的实验中，小于70B级别的模型，若不经过微调，很难达到较好的效果。因此，我们建议开发者使用大于70B级别的模型进行微调，以达到更好的效果。
 2. 由于Agent的脆弱性，temperture参数的设置对于模型的效果有很大的影响。我们建议开发者在使用自定义Agent时，对于不同的模型，将其设置成0.1以下，以达到更好的效果。
 3. 即使使用了大于70B级别的模型，开发者也应该在Prompt上进行深度优化，以让模型能成功的选择工具并完成任务。
 4. Qwen系列模型已经对Agent进行了对其，但是经过开发组调试，其效果尚且不能完成大规模的Agent任务。
 
 
-- ### 使用自定义的微调模型
+### 使用自定义的微调模型
 
-- ### 使用自定义的嵌入模型
+### 使用自定义的嵌入模型
 
-- ### 使用自定义的文本类型
+### 使用自定义的文本类型
 
 
-- ### 日志功能
+### 日志功能
 
 
 
 
 ## 支持列表
 
-- ### LLM 模型支持列表
+### LLM 模型支持列表
 
-  - #### 本地模型
+#### 本地模型
 
 本地 LLM 模型接入基于 [FastChat](https://github.com/lm-sys/FastChat) 实现，支持模型如下：
 
@@ -387,7 +387,7 @@ Thought: {agent_scratchpad}
 
 以上模型支持列表可能随 [FastChat](https://github.com/lm-sys/FastChat) 更新而持续更新，可参考 [FastChat 已支持模型列表](https://github.com/lm-sys/FastChat/blob/main/docs/model_support.md)。
 
-  - #### 联网模型
+#### 联网模型
 
 支持的联网模型
 - [ChatGPT](https://api.openai.com)
@@ -398,9 +398,9 @@ Thought: {agent_scratchpad}
 - [阿里云通义千问](https://dashscope.aliyun.com/)
 
 
-- ### Embedding 模型支持列表
+### Embedding 模型支持列表
 
-  - #### 本地模型
+#### 本地模型
 
 本项目支持调用 [HuggingFace](https://huggingface.co/models?pipeline_tag=sentence-similarity) 中的 Embedding 模型，已支持的 Embedding 模型如下：
 - [moka-ai/m3e-small](https://huggingface.co/moka-ai/m3e-small)
@@ -424,15 +424,15 @@ Thought: {agent_scratchpad}
 - [sensenova/piccolo-base-zh](https://huggingface.co/sensenova/piccolo-large-zh)
 
 
-  - #### 联网模型
+#### 联网模型
 
 除本地模型外，本项目也支持直接接入 OpenAI的在线嵌入模型。
 支持的联网模型
 - [OpenAI/text-embedding-ada-002](https://platform.openai.com/docs/guides/embeddings)
 
-- ### 分词器支持列表
+### 分词器支持列表
 
-  - #### Langchain 中的分词器
+#### Langchain 中的分词器
 
 本项目支持调用 [Langchain](https://api.python.langchain.com/en/latest/api_reference.html#module-langchain.text_splitter) 的 Text Splitter 分词器以及基于此改进的自定义分词器，已支持的 Text Splitter 类型如下：
 - CharacterTextSplitter
@@ -445,7 +445,7 @@ Thought: {agent_scratchpad}
 - SentenceTransformersTokenTextSplitter
 - SpacyTextSplitter
 
-  - #### 自定义分词器
+#### 自定义分词器
 
 已经支持的定制分词器如下：
 
@@ -454,9 +454,9 @@ Thought: {agent_scratchpad}
 - [ChineseTextSplitter](text_splitter/chinese_text_splitter.py)
 
 
-- ### 向量数据库支持列表
+### 向量数据库支持列表
 
-  - #### 本地向量数据库
+#### 本地向量数据库
 
 目前支持的本地向量数据库列表如下：
 
@@ -464,19 +464,19 @@ Thought: {agent_scratchpad}
 - [Milvus](https://github.com/milvus-io/milvus)
 - [PGVector](https://github.com/pgvector/pgvector)
 
-  - #### 联网向量数据库
+#### 联网向量数据库
 
 目前，本项目还不支持联网的向量数据库，我们将在未来提供支持。
 
-- ### Agent插件支持列表
+### Agent插件支持列表
 
-  - #### 本地工具
+#### 本地工具
 
 - 翻译工具，实现对输入的任意语言翻译。 
 - 数学工具，使用LLMMathChain 实现数学计算。
 
 
-  - #### 联网工具
+#### 联网工具
 
 -  天气工具，使用自定义的LLMWetherChain实现天气查询，调用和风天气API。
 -  我们支持Langchain支持的Agent工具，在代码中，我们已经提供了Shell和Google Search两个工具的实现。
@@ -486,37 +486,37 @@ Thought: {agent_scratchpad}
 
 ## 如何做出贡献
 
-- ### issue 规范
+### issue 规范
 
-  - #### 什么issue是不会被回复的
+#### 什么issue是不会被回复的
 1. 在提出issue前，请查看您的提出的问题是否已经在issue内出现，重复的问题将 **不会被回复** 。
 2. 关于环境配置问题的issue将  **不会被回复** 。
 3. 与项目无关的issue将  **不会被回复** 。
 4. 超过30天没有更新动态的issue将  **被关闭** 。
 
-  - #### 如何提出issue
+#### 如何提出issue
 
 1. 
 
-- ### PR规范 
+### PR规范 
 
-  - #### 提出新的通用自定义分词器
+#### 提出新的通用自定义分词器
 
 1. 将您的分词器所在的代码文件放在```text_splitter```文件夹下，文件名为您的分词器名字`my_splitter.py`，然后在`__init__.py`中导入您的分词器。
 2. 发起PR，并说明您的分词器面向的场景或者改进之处。我们非常期待您能举例一个具体的应用场景。
 
-  - #### 提出新的 Agent 工具
+#### 提出新的 Agent 工具
 
 1. 将您的Agent工具所在的代码放在 ```server/agent```文件夹下，文件名为您的工具名字`my_tools.py`，然后在`tools.py`中导入您的工具。
 2. 发起PR，说明您的工具面向的场景或改进之处，并说明如何进行测试和调用。我们非常期待您能举例一个具体的应用场景。
-  - #### 提出新的自定义模型
+
+#### 提出新的自定义模型
 
 1. 将您的模型贡献到huggingface平台上，并开放给开发人员下载。
 2. 发起PR，说明您的工具面向的场景或改进之处，并说明如何进行测试和调用。我们非常期待您能举例一个具体的应用场景。
 3. 由开发人员测试通过后，将您的模型添加到合作模型名单中。
 
-
-  - #### 修复bug & 增加其他新功能
+#### 修复bug & 增加其他新功能
 
 1. 一个PR中必须 **只有一个或者一类功能增加，或者修复一个bug** ，多个功能混合的PR将 **不会被接受** 。
 2. 说明您增加的功能或者改进之处，并说明如何进行测试和调用。我们非常期待您能举例一个具体的应用场景。
@@ -526,7 +526,7 @@ Thought: {agent_scratchpad}
 
 ## 关于我们
 
-- ### 主要开发者名单
+### 主要开发者名单
 
 以下使我们团队主要开发者名单和负责的模块：
 #### [小明](小明的github链接)
@@ -538,21 +538,21 @@ Thought: {agent_scratchpad}
 + 主要框架设计
 
 
-- ### 合作伙伴名单
+### 合作伙伴名单
 
 + [公司A](公司A的网站)
 + [公司B](公司B的网站)
 
 
 
-- ### 项目荣誉
+### 项目荣誉
 
 
 #### 荣誉A
 
 项目在 xx比赛中获奖
 
-- ### 加入我们
+### 加入我们
 
 **telegram**
 
