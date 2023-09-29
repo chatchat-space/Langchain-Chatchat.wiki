@@ -27,10 +27,6 @@
 
 ![实现原理图2](https://github.com/chatchat-space/langchain-chatchat/blob/master/img/langchain+chatglm2.png?raw=True)
 
-
-### 支持功能简介
-
-
 ## 开发环境部署
 ### 配置要求
 #### 软件要求
@@ -174,11 +170,6 @@ $ git clone https://huggingface.co/moka-ai/m3e-base
 当前项目的知识库信息存储在数据库中，在正式运行项目之前请先初始化数据库（我们强烈建议您在执行操作前备份您的知识文件）。
 
 - 如果您是从 `0.2.4` 以及之前的版本升级过来的用户，请直接删除旧的知识库中的向量文件，重新生成。
-
-  ```shell
-  
-  $ python init_database.py
-  ```
 - 如果您是第一次运行本项目，知识库尚未建立，或者配置文件中的知识库类型、嵌入模型发生变化，或者之前的向量库没有开启 `normalize_L2`，需要以下命令初始化或重建知识库：
 
   ```shell
@@ -559,12 +550,11 @@ Thought: {agent_scratchpad}
 
 **微信公众号**
 
-<img src="https://github.com/chatchat-space/langchain-chatchat/blob/master/img/official_account.png?raw=True" alt="图片" width="900" height="300" />
+<img src="https://github.com/chatchat-space/langchain-chatchat/blob/master/img/official_account.png?raw=True" alt="图片" width="900" height="275" />
 
 🎉 Langchain-Chatchat 项目官方公众号，欢迎扫码关注。
 
 **微信交流群**
 <img src="https://github.com/chatchat-space/langchain-chatchat/blob/master/img/qr_code_63.jpg?raw=True" alt="图片" width="300" height="300" />
-<img src="https://github.com/chatchat-space/langchain-chatchat/blob/master/img/qr_code_64.jpg?raw=True" alt="图片" width="300" height="300" />
 
 由于微信交流群一次只能容纳200人，需要经常更换二维码，您可以前往 [README.md](README.md) 的文件中扫描最新的微信交流群二维码加入我们的微信咨询群。
