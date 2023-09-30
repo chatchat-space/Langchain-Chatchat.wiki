@@ -78,7 +78,7 @@
 
 **微信公众号**
 
-<img src= "https://github.com/chatchat-space/Langchain-Chatchat/blob/master/img/official_account.png" alt="图片" width="900" height="250" />
+<img src= "https://github.com/chatchat-space/Langchain-Chatchat/blob/master/img/official_account.png" alt="图片" width="900" height="275" />
 
 🎉 Langchain-Chatchat 项目官方公众号，欢迎扫码关注。
 
