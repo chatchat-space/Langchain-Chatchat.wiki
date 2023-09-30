@@ -1,4 +1,8 @@
-# 欢迎来到Langchain‐Chatchat的Wiki
+
+![](https://github.com/chatchat-space/Langchain-Chatchat/blob/master/img/logo-long-chatchat-trans-v2.png)
+
+> 欢迎来到Langchain‐Chatchat的Wiki , 在这里开启Langchain与大模型的邂逅!
+
 
 ## 项目简介
 
@@ -15,7 +19,12 @@
 
 ## 算法流程
 
+大家可以前往Bilibili平台查看原理介绍视频：
+
 📺 [原理介绍视频](https://www.bilibili.com/video/BV13M4y1e7cN/?share_source=copy_web&vd_source=e6c5aafe684f30fbe41925d61ca6d514)
+
+
+开发组也为大家绘制了一张实现原理图，效果如下：
 
 ![实现原理图](https://github.com/chatchat-space/Langchain-Chatchat/blob/master/img/langchain+chatglm.png)
 
@@ -64,7 +73,8 @@
 ## 加入我们
 
 **telegram**
-敬请期待
+
+[![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white "langchain-chatglm")](https://t.me/+RjliQ3jnJ1YyN2E9)
 
 **微信公众号**
 
