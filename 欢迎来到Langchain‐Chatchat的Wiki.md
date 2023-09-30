@@ -15,11 +15,11 @@
 
 📺 [原理介绍视频](https://www.bilibili.com/video/BV13M4y1e7cN/?share_source=copy_web&vd_source=e6c5aafe684f30fbe41925d61ca6d514)
 
-![实现原理图](img/langchain+chatglm.png)
+![实现原理图](https://github.com/chatchat-space/Langchain-Chatchat/blob/master/img/langchain+chatglm.png)
 
 从文档处理角度来看，实现流程如下：
 
-![实现原理图2](img/langchain+chatglm2.png)
+![实现原理图2](https://github.com/chatchat-space/Langchain-Chatchat/blob/master/img/langchain+chatglm2.png)
 
 
 ## 技术路线图
@@ -66,10 +66,13 @@
 
 **微信公众号**
 
-<img src="img/official_account.png" alt="图片" width="900" height="300" />
+<img src= "https://github.com/chatchat-space/Langchain-Chatchat/blob/master/img/official_account.png" alt="图片" width="900" height="250" />
 
 🎉 Langchain-Chatchat 项目官方公众号，欢迎扫码关注。
 
 **微信交流群**
 
-由于微信交流群一次只能容纳200人，需要经常更换二维码，您可以前往 [READ.md](README.md) 的文件中扫描最新的微信交流群二维码加入我们的微信咨询群。
+欢迎加入我们的微信交流群
+
+<img src= "https://github.com/chatchat-space/Langchain-Chatchat/blob/master/img/qr_code_64.jpg" alt="图片" width="250" height="250" />
+
