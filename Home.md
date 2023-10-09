@@ -86,5 +86,5 @@
 
 欢迎加入我们的微信交流群
 
-<img src= "https://github.com/chatchat-space/Langchain-Chatchat/blob/master/img/qr_code_64.jpg" alt="图片" width="250" height="250" />
+<img src= "https://github.com/chatchat-space/Langchain-Chatchat/blob/master/img/qr_65.png" alt="图片" width="250" height="250" />
 
