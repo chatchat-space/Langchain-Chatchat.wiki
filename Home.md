@@ -1,7 +1,7 @@
 
 ![](https://github.com/chatchat-space/Langchain-Chatchat/blob/master/img/logo-long-chatchat-trans-v2.png)
 
-> 欢迎来到Langchain‐Chatchat的Wiki , 在这里开启Langchain与大模型的邂逅!
+> 欢迎来到 Langchain‐Chatchat 的 Wiki , 在这里开启 Langchain 与大模型的邂逅!
 
 
 ## 项目简介
@@ -22,7 +22,6 @@
 大家可以前往Bilibili平台查看原理介绍视频：
 
 📺 [原理介绍视频](https://www.bilibili.com/video/BV13M4y1e7cN/?share_source=copy_web&vd_source=e6c5aafe684f30fbe41925d61ca6d514)
-
 
 开发组也为大家绘制了一张实现原理图，效果如下：
 
@@ -78,7 +77,7 @@
 
 **微信公众号**
 
-<img src= "https://github.com/chatchat-space/Langchain-Chatchat/blob/master/img/official_account.png"  />
+![](https://github.com/chatchat-space/Langchain-Chatchat/blob/master/img/official_wechat_mp_account.png)
 
 🎉 Langchain-Chatchat 项目官方公众号，欢迎扫码关注。
 
@@ -86,5 +85,5 @@
 
 欢迎加入我们的微信交流群
 
-<img src= "https://github.com/chatchat-space/Langchain-Chatchat/blob/master/img/qr_65.png" alt="图片" width="250" height="250" />
+<img src= "https://github.com/chatchat-space/Langchain-Chatchat/blob/master/img/qr_code_64_2.png" alt="图片" width="250" height="250" />
 
