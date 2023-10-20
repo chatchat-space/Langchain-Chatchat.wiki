@@ -53,14 +53,16 @@
   - [X] 搜索引擎接入
     - [X] Bing 搜索
     - [X] DuckDuckGo 搜索
+    - [X] Metaphor 搜索
   - [X] Agent 实现
     - [X] 基础React形式的Agent实现，包括调用计算器等
     - [X] Langchain 自带的Agent实现和调用
-    - [ ] 更多模型的Agent支持
+    - [X] 智能调用不同的数据库和联网知识
     - [ ] 更多工具
 - [X] LLM 模型接入
   - [X] 支持通过调用 [FastChat](https://github.com/lm-sys/fastchat) api 调用 llm
   - [X] 支持 ChatGLM API 等 LLM API 的接入
+  - [X] 支持 Langchain 框架支持的LLM API 接入
 - [X] Embedding 模型接入
   - [X] 支持调用 HuggingFace 中各开源 Emebdding 模型
   - [X] 支持 OpenAI Embedding API 等 Embedding API 的接入
