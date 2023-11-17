@@ -37,12 +37,18 @@
 - [X] Langchain 应用
   - [X] 本地数据接入
     - [X] 接入非结构化文档
-      - [X] .md
-      - [X] .txt
-      - [X] .docx
-    - [ ] 结构化数据接入
-      - [X] .csv
-      - [ ] .xlsx
+      - [X] .txt, .rtf, .epub, .srt
+      - [X] .eml, .msg
+      - [X] .html, .xml, .toml
+      - [X] .json, .jsonl
+      - [X] .md, .rst
+      - [X] .docx, .doc, .pptx, .ppt, .odt
+      - [X] .pdf
+      - [X] .jpg, .jpeg, .png, .bmp
+      - [X] .py, .ipynb
+    - [X] 结构化数据接入
+      - [X] .csv, .tsv
+      - [X] .xlsx, .xlsd
     - [ ] 分词及召回
       - [X] 接入不同类型 TextSplitter
       - [X] 优化依据中文标点符号设计的 ChineseTextSplitter
@@ -66,6 +72,7 @@
 - [X] Embedding 模型接入
   - [X] 支持调用 HuggingFace 中各开源 Emebdding 模型
   - [X] 支持 OpenAI Embedding API 等 Embedding API 的接入
+  - [X] 支持 智谱AI、百度千帆、千问、MiniMax 等在 Embedding API 的接入
 - [X] 基于 FastAPI 的 API 方式调用
 - [X] Web UI
   - [X] 基于 Streamlit 的 Web UI
