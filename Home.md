@@ -72,7 +72,7 @@
 - [X] Embedding 模型接入
   - [X] 支持调用 HuggingFace 中各开源 Emebdding 模型
   - [X] 支持 OpenAI Embedding API 等 Embedding API 的接入
-  - [X] 支持 智谱AI、百度千帆、千问、MiniMax 等在 Embedding API 的接入
+  - [X] 支持 智谱AI、百度千帆、千问、MiniMax 等在线 Embedding API 的接入
 - [X] 基于 FastAPI 的 API 方式调用
 - [X] Web UI
   - [X] 基于 Streamlit 的 Web UI
