@@ -39,10 +39,11 @@
     - [X] 接入非结构化文档
       - [X] .txt, .rtf, .epub, .srt
       - [X] .eml, .msg
-      - [X] .html, .xml, .toml
+      - [X] .html, .xml, .toml, .mhtml
       - [X] .json, .jsonl
       - [X] .md, .rst
       - [X] .docx, .doc, .pptx, .ppt, .odt
+      - [X] .enex
       - [X] .pdf
       - [X] .jpg, .jpeg, .png, .bmp
       - [X] .py, .ipynb
