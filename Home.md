@@ -49,7 +49,7 @@
       - [X] .py, .ipynb
     - [X] 结构化数据接入
       - [X] .csv, .tsv
-      - [X] .xlsx, .xlsd
+      - [X] .xlsx, .xls, .xlsd
     - [ ] 分词及召回
       - [X] 接入不同类型 TextSplitter
       - [X] 优化依据中文标点符号设计的 ChineseTextSplitter
