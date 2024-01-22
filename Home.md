@@ -32,7 +32,7 @@
 ![实现原理图2](https://github.com/chatchat-space/Langchain-Chatchat/blob/master/img/langchain+chatglm2.png)
 
 
-## 技术路线图
+## 技术路线图（截止0.2.10）
 
 - [X] Langchain 应用
   - [X] 本地数据接入
@@ -50,13 +50,9 @@
     - [X] 结构化数据接入
       - [X] .csv, .tsv
       - [X] .xlsx, .xls, .xlsd
-    - [ ] 分词及召回
+    - [X] 分词及召回
       - [X] 接入不同类型 TextSplitter
       - [X] 优化依据中文标点符号设计的 ChineseTextSplitter
-      - [ ] 重新实现上下文拼接召回
-    - [ ] 本地网页接入
-    - [ ] SQL 接入
-    - [ ] 知识图谱/图数据库接入
   - [X] 搜索引擎接入
     - [X] Bing 搜索
     - [X] DuckDuckGo 搜索
@@ -65,7 +61,6 @@
     - [X] 基础React形式的Agent实现，包括调用计算器等
     - [X] Langchain 自带的Agent实现和调用
     - [X] 智能调用不同的数据库和联网知识
-    - [ ] 更多工具
 - [X] LLM 模型接入
   - [X] 支持通过调用 [FastChat](https://github.com/lm-sys/fastchat) api 调用 llm
   - [X] 支持 ChatGLM API 等 LLM API 的接入
